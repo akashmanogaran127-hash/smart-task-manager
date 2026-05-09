@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Task Dashboard</title>
+<link rel="stylesheet" href="/static/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="topbar">
+    <h2>Smart Task Manager</h2>
+    <button onclick="logout()" class="logout">Logout</button>
+</div>
+
+<div class="container">
+
+        <div class="card blue"><h3>Total</h3><p id="total">0</p></div>
+        <div class="card green"><h3>Completed</h3><p id="completed">0</p></div>
+        <div class="card orange"><h3>Pending</h3><p id="pending">0</p></div>
+    </div>
+
+    
+    <div class="task-box">
+        <input id="title" placeholder="Task title">
+        <input id="desc" placeholder="Description">
+
+        <select id="priority">
+            <option>Low</option>
+            <option>Medium</option>
+            <option>High</option>
+        </select>
+
+        <button onclick="addTask()">+ Add Task</button>
+    </div>
+
+    
+    <div id="tasks" class="task-list"></div>
+
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
