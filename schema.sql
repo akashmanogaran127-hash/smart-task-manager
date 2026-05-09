@@ -11,5 +11,5 @@ CREATE TABLE tasks (
     priority VARCHAR(50),
     status VARCHAR(50),
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    user_id INTEGER
+    user_id INTEGER REFERENCES users(id)
 );
